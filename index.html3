@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isbitaalka Dayax</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Isbitaalka Dayax</h1>
+        <p>Caafimaadkaaga waa himiladeena</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Bogga Hore</a></li>
+            <li><a href="#services">Adeegyada</a></li>
+            <li><a href="#doctors">Dhakhaatiirta</a></li>
+            <li><a href="#gallery">Sawirrada</a></li>
+            <li><a href="#contact">Nala Soo Xiriir</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Kusoo dhowow Isbitaalka Dayax</h2>
+        <p>Waxaan kuu haynaa daryeel caafimaad oo casri ah.</p>
+    </section>
+
+    <section id="services">
+        <h2 style="text-align:center;">Adeegyada Isbitaalka</h2>
+        <div class="row">
+            <div class="col">
+                <h3>Qaybta Hooyada & Dhallaanka</h3>
+                <p>Kormeer, dhalmo iyo daryeel tayo sare leh.</p>
+            </div>
+            <div class="col">
+                <h3>Qaybta Qalliinka</h3>
+                <p>Qalliimo casri ah oo ay qabtaan takhaatiir khibrad leh.</p>
+            </div>
+            <div class="col">
+                <h3>Shaybaarka</h3>
+                <p>Baaritaano degdeg ah oo natiijo sax ah leh.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors">
+        <h2 style="text-align:center;">Dhakhaatiirta</h2>
+        <div class="row">
+            <div class="col">
+                <img src="doctor1.jpg" alt="Dr. Abdifitaah">
+                <h3>Dr. Abdifitaah</h3>
+                <p>Dhakhtar guud (General Practitioner)</p>
+            </div>
+            <div class="col">
+                <img src="doctor2.jpg" alt="Dr. Khalid">
+                <h3>Dr. Khalid</h3>
+                <p>Dhakhtar qaliinka (Surgeon)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 style="text-align:center;">Sawirrada Isbitaalka</h2>
+        <div class="row">
+            <div class="col">
+                <img src="hospital1.jpg" alt="Sawir Isbitaal">
+            </div>
+            <div class="col">
+                <img src="hospital2.jpg" alt="Sawir Qaybaha">
+            </div>
+            <div class="col">
+                <img src="hospital3.jpg" alt="Sawir Gudaha">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 style="text-align:center;">Nala Soo Xiriir</h2>
+        <form style="max-width:400px;margin:auto;">
+            <input type="text" placeholder="Magacaaga" style="width:100%;padding:10px;margin:8px 0;">
+            <input type="email" placeholder="Emailkaaga" style="width:100%;padding:10px;margin:8px 0;">
+            <textarea placeholder="Fariintaada" style="width:100%;padding:10px;margin:8px 0;"></textarea>
+            <button type="submit" style="padding:10px 20px;background:#008cff;color:white;border:none;border-radius:5px;">Dir Fariinta</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Isbitaalka Dayax — Xuquuqdu way dhowran tahay.</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isbitaalka Dayax</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Isbitaalka Dayax</h1>
+        <p>Caafimaadkaaga waa himiladeena</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Bogga Hore</a></li>
+            <li><a href="#services">Adeegyada</a></li>
+            <li><a href="#doctors">Dhakhaatiirta</a></li>
+            <li><a href="#gallery">Sawirrada</a></li>
+            <li><a href="#contact">Nala Soo Xiriir</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Kusoo dhowow Isbitaalka Dayax</h2>
+        <p>Waxaan kuu haynaa daryeel caafimaad oo casri ah.</p>
+    </section>
+
+    <section id="services">
+        <h2 style="text-align:center;">Adeegyada Isbitaalka</h2>
+        <div class="row">
+            <div class="col">
+                <h3>Qaybta Hooyada & Dhallaanka</h3>
+                <p>Kormeer, dhalmo iyo daryeel tayo sare leh.</p>
+            </div>
+            <div class="col">
+                <h3>Qaybta Qalliinka</h3>
+                <p>Qalliimo casri ah oo ay qabtaan takhaatiir khibrad leh.</p>
+            </div>
+            <div class="col">
+                <h3>Shaybaarka</h3>
+                <p>Baaritaano degdeg ah oo natiijo sax ah leh.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors">
+        <h2 style="text-align:center;">Dhakhaatiirta</h2>
+        <div class="row">
+            <div class="col">
+                <img src="doctor1.jpg" alt="Dr. Abdifitaah">
+                <h3>Dr. Abdifitaah</h3>
+                <p>Dhakhtar guud (General Practitioner)</p>
+            </div>
+            <div class="col">
+                <img src="doctor2.jpg" alt="Dr. Khalid">
+                <h3>Dr. Khalid</h3>
+                <p>Dhakhtar qaliinka (Surgeon)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 style="text-align:center;">Sawirrada Isbitaalka</h2>
+        <div class="row">
+            <div class="col">
+                <img src="hospital1.jpg" alt="Sawir Isbitaal">
+            </div>
+            <div class="col">
+                <img src="hospital2.jpg" alt="Sawir Qaybaha">
+            </div>
+            <div class="col">
+                <img src="hospital3.jpg" alt="Sawir Gudaha">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 style="text-align:center;">Nala Soo Xiriir</h2>
+        <form style="max-width:400px;margin:auto;">
+            <input type="text" placeholder="Magacaaga" style="width:100%;padding:10px;margin:8px 0;">
+            <input type="email" placeholder="Emailkaaga" style="width:100%;padding:10px;margin:8px 0;">
+            <textarea placeholder="Fariintaada" style="width:100%;padding:10px;margin:8px 0;"></textarea>
+            <button type="submit" style="padding:10px 20px;background:#008cff;color:white;border:none;border-radius:5px;">Dir Fariinta</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Isbitaalka Dayax — Xuquuqdu way dhowran tahay.</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isbitaalka Dayax</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Isbitaalka Dayax</h1>
+        <p>Caafimaadkaaga waa himiladeena</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Bogga Hore</a></li>
+            <li><a href="#services">Adeegyada</a></li>
+            <li><a href="#doctors">Dhakhaatiirta</a></li>
+            <li><a href="#gallery">Sawirrada</a></li>
+            <li><a href="#contact">Nala Soo Xiriir</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Kusoo dhowow Isbitaalka Dayax</h2>
+        <p>Waxaan kuu haynaa daryeel caafimaad oo casri ah.</p>
+    </section>
+
+    <section id="services">
+        <h2 style="text-align:center;">Adeegyada Isbitaalka</h2>
+        <div class="row">
+            <div class="col">
+                <h3>Qaybta Hooyada & Dhallaanka</h3>
+                <p>Kormeer, dhalmo iyo daryeel tayo sare leh.</p>
+            </div>
+            <div class="col">
+                <h3>Qaybta Qalliinka</h3>
+                <p>Qalliimo casri ah oo ay qabtaan takhaatiir khibrad leh.</p>
+            </div>
+            <div class="col">
+                <h3>Shaybaarka</h3>
+                <p>Baaritaano degdeg ah oo natiijo sax ah leh.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors">
+        <h2 style="text-align:center;">Dhakhaatiirta</h2>
+        <div class="row">
+            <div class="col">
+                <img src="doctor1.jpg" alt="Dr. Abdifitaah">
+                <h3>Dr. Abdifitaah</h3>
+                <p>Dhakhtar guud (General Practitioner)</p>
+            </div>
+            <div class="col">
+                <img src="doctor2.jpg" alt="Dr. Khalid">
+                <h3>Dr. Khalid</h3>
+                <p>Dhakhtar qaliinka (Surgeon)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 style="text-align:center;">Sawirrada Isbitaalka</h2>
+        <div class="row">
+            <div class="col">
+                <img src="hospital1.jpg" alt="Sawir Isbitaal">
+            </div>
+            <div class="col">
+                <img src="hospital2.jpg" alt="Sawir Qaybaha">
+            </div>
+            <div class="col">
+                <img src="hospital3.jpg" alt="Sawir Gudaha">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 style="text-align:center;">Nala Soo Xiriir</h2>
+        <form style="max-width:400px;margin:auto;">
+            <input type="text" placeholder="Magacaaga" style="width:100%;padding:10px;margin:8px 0;">
+            <input type="email" placeholder="Emailkaaga" style="width:100%;padding:10px;margin:8px 0;">
+            <textarea placeholder="Fariintaada" style="width:100%;padding:10px;margin:8px 0;"></textarea>
+            <button type="submit" style="padding:10px 20px;background:#008cff;color:white;border:none;border-radius:5px;">Dir Fariinta</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Isbitaalka Dayax — Xuquuqdu way dhowran tahay.</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isbitaalka Dayax</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Isbitaalka Dayax</h1>
+        <p>Caafimaadkaaga waa himiladeena</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Bogga Hore</a></li>
+            <li><a href="#services">Adeegyada</a></li>
+            <li><a href="#doctors">Dhakhaatiirta</a></li>
+            <li><a href="#gallery">Sawirrada</a></li>
+            <li><a href="#contact">Nala Soo Xiriir</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Kusoo dhowow Isbitaalka Dayax</h2>
+        <p>Waxaan kuu haynaa daryeel caafimaad oo casri ah.</p>
+    </section>
+
+    <section id="services">
+        <h2 style="text-align:center;">Adeegyada Isbitaalka</h2>
+        <div class="row">
+            <div class="col">
+                <h3>Qaybta Hooyada & Dhallaanka</h3>
+                <p>Kormeer, dhalmo iyo daryeel tayo sare leh.</p>
+            </div>
+            <div class="col">
+                <h3>Qaybta Qalliinka</h3>
+                <p>Qalliimo casri ah oo ay qabtaan takhaatiir khibrad leh.</p>
+            </div>
+            <div class="col">
+                <h3>Shaybaarka</h3>
+                <p>Baaritaano degdeg ah oo natiijo sax ah leh.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors">
+        <h2 style="text-align:center;">Dhakhaatiirta</h2>
+        <div class="row">
+            <div class="col">
+                <img src="doctor1.jpg" alt="Dr. Abdifitaah">
+                <h3>Dr. Abdifitaah</h3>
+                <p>Dhakhtar guud (General Practitioner)</p>
+            </div>
+            <div class="col">
+                <img src="doctor2.jpg" alt="Dr. Khalid">
+                <h3>Dr. Khalid</h3>
+                <p>Dhakhtar qaliinka (Surgeon)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 style="text-align:center;">Sawirrada Isbitaalka</h2>
+        <div class="row">
+            <div class="col">
+                <img src="hospital1.jpg" alt="Sawir Isbitaal">
+            </div>
+            <div class="col">
+                <img src="hospital2.jpg" alt="Sawir Qaybaha">
+            </div>
+            <div class="col">
+                <img src="hospital3.jpg" alt="Sawir Gudaha">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 style="text-align:center;">Nala Soo Xiriir</h2>
+        <form style="max-width:400px;margin:auto;">
+            <input type="text" placeholder="Magacaaga" style="width:100%;padding:10px;margin:8px 0;">
+            <input type="email" placeholder="Emailkaaga" style="width:100%;padding:10px;margin:8px 0;">
+            <textarea placeholder="Fariintaada" style="width:100%;padding:10px;margin:8px 0;"></textarea>
+            <button type="submit" style="padding:10px 20px;background:#008cff;color:white;border:none;border-radius:5px;">Dir Fariinta</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Isbitaalka Dayax — Xuquuqdu way dhowran tahay.</p>
+    </footer>
+</body>
+</html>
